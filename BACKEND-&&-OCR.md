@@ -46,5 +46,5 @@
 
    > autofill signup input form of name,address
 
-## NCP 설정법
-[NCP 설정법 링크](https://www.notion.so/NCP-19083b7878254de6b72faf39281342e2)
+* NCP 설정법
+   > [NCP 설정법 링크](https://www.notion.so/NCP-19083b7878254de6b72faf39281342e2)
